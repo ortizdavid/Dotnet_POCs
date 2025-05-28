@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "OaPbOloOGYVnvB1fWN8JGApNFEPh1dRMDeLWdc6ONkI=",
+  "Source": "MonitoringApp",
+  "BasePath": "_content/MonitoringApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
